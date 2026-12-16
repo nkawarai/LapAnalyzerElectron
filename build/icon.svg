@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f7f4d"/>
+      <stop offset="1" stop-color="#0b3822"/>
+    </linearGradient>
+    <clipPath id="dial"><circle cx="100" cy="116" r="66"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <g transform="translate(512 512) scale(3.3) translate(-100 -102)">
+    <!-- ストップウォッチ: リューズとサイドボタン -->
+    <rect x="88" y="8" width="24" height="16" rx="4" fill="#ffc94a"/>
+    <rect x="94" y="22" width="12" height="16" fill="#e0a82a"/>
+    <g transform="rotate(42 100 116)"><rect x="93" y="26" width="14" height="14" rx="3" fill="#ffc94a"/></g>
+    <!-- 文字盤 -->
+    <circle cx="100" cy="116" r="80" fill="#ffc94a"/>
+    <circle cx="100" cy="116" r="70" fill="#0d3a24"/>
+    <!-- 目盛り -->
+    <g stroke="#ffc94a" stroke-width="3" stroke-linecap="round" opacity=".85">
+      <line x1="100" y1="50" x2="100" y2="56"/>
+      <line x1="100" y1="176" x2="100" y2="182"/>
+      <line x1="34" y1="116" x2="40" y2="116"/>
+      <line x1="160" y1="116" x2="166" y2="116"/>
+    </g>
+    <!-- 馬の横顔(文字盤の円でクリップ) -->
+    <g clip-path="url(#dial)">
+      <g transform="translate(0 16)">
+        <path fill="#ffc94a" d="M 82 44 C 62 58 48 90 40 130 C 36 150 34 170 30 200 L 56 200 C 54 170 58 130 68 100 C 74 84 82 68 94 56 Z"/>
+        <path fill="#f6f0dc" d="M 90 30 C 96 38 100 46 100 54 C 112 66 128 88 142 104 C 150 112 156 120 154 130 C 152 140 140 142 132 138 C 126 136 122 132 118 134 C 114 142 112 150 104 156 C 96 162 88 172 84 200 L 56 200 C 58 160 62 120 72 92 C 78 74 84 60 80 48 C 82 40 86 34 90 30 Z"/>
+        <circle cx="117" cy="82" r="4.5" fill="#0d3a24"/>
+        <ellipse cx="147" cy="124" rx="2.6" ry="4" fill="#0d3a24" transform="rotate(-25 147 124)"/>
+      </g>
+    </g>
+  </g>
+</svg>

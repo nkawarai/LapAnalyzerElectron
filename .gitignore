@@ -1,0 +1,24 @@
+# 依存パッケージ
+node_modules/
+
+# electron-builder の出力(.exe / .dmg など)
+dist/
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ログ
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 環境変数・秘密情報
+.env
+.env.*
+
+# エディタ
+.vscode/
+.idea/
+*.swp

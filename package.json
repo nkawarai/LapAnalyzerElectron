@@ -1,0 +1,22 @@
+{
+  "name": "lap-analyzer",
+  "version": "1.0.0",
+  "description": "競馬ラップ解析",
+  "author": "Nobuyuki",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist:win": "electron-builder --win portable",
+    "dist:mac": "electron-builder --mac dmg"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.example.lapanalyzer",
+    "productName": "LapAnalyzer",
+    "files": ["src/**/*"]
+  }
+}

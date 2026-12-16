@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ラップ解析</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ラップ解析</h1>
+  </header>
+
+  <main>
+    <section class="input">
+      <label for="laps">レースラップ</label>
+      <textarea id="laps" rows="1" spellcheck="false" autofocus
+        placeholder="12.8 - 11.5 - 12.9 - 13.4 - 12.9 - 12.5 - 13.1 - 12.3 - 12.6"></textarea>
+      <div class="controls">
+        <label><input id="minutes" type="checkbox"> 分:秒で表示</label>
+        <button id="analyze" class="primary">解析</button>
+      </div>
+      <p id="error" role="alert"></p>
+    </section>
+
+    <div id="results" hidden>
+      <section class="panel">
+        <div class="board-head"><h2>サマリー</h2><button id="copy-summary">コピー</button></div>
+        <div id="summary" class="lines"></div>
+      </section>
+      <section class="board" data-key="furlong">
+        <div class="board-head"><h2>ハロンラップ</h2><button class="copy">コピー</button></div>
+        <ol class="cells"></ol>
+      </section>
+      <section class="board" data-key="passing">
+        <div class="board-head"><h2>通過タイム</h2><button class="copy">コピー</button></div>
+        <ol class="cells"></ol>
+      </section>
+      <section class="board" data-key="agari">
+        <div class="board-head"><h2>上がりタイム</h2><button class="copy">コピー</button></div>
+        <ol class="cells"></ol>
+      </section>
+      <section class="panel">
+        <div class="board-head"><h2>ラップグラフ</h2></div>
+        <svg id="chart" role="img" aria-label="ラップタイムの折れ線グラフ"></svg>
+        <button id="save-chart">グラフを画像形式で保存する</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="lap.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
